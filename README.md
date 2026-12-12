@@ -19,3 +19,5 @@ A responsive personal portfolio built with HTML, CSS, Bootstrap 5 and JavaScript
 - LinkedIn: https://www.linkedin.com/in/k-shruthika-9a92433a6
 
 Update the project descriptions and skills as needed to reflect your latest work.
+
+<img width="1882" height="846" alt="image" src="https://github.com/user-attachments/assets/c687ea19-2aeb-4fb6-bfb7-3ade6fd667fd" />
